@@ -3,7 +3,7 @@ import Link from 'next/link'
 export default function HomePage() {
   return (
     <main className="p-8">
-      <h1 className="text-3xl font-bold mb-4">Grocery Store App</h1>
+      <h1 className="text-3xl font-bold mb-4">Jeffrey Grocery Store</h1>
         <p className="mb-6">School project demo using Next.js and Supabase.</p>
 
         <div className="flex gap-4">
